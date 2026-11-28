@@ -1,5 +1,7 @@
 # IIIF Service Workbench
 
+> 任务栏图标：IIIF 官方 logo + 右下角云朵/闪电徽章，用于与 IIIF Annotation Parser（饼图徽章）区分。
+
 > **版本**：v1.0.0（稳定版，2026-11-22 定版；界面版本固定，不再自动递增）。此前的 v6.0.1 – v6.1.2 为开发版本，v1.0.1 – v1.0.4 为内部修复构建，均仅作历史记录。
 > 每次构建的差异由开发构建戳标识：`ui\build-history.txt`，或运行 `IIIF服务控制台.exe --test version`。
 
