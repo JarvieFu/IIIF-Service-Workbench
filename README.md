@@ -4,6 +4,8 @@
 
 ![IIIF 服务控制台](ui/preview.png)
 
+> [打开交互式架构总览](https://jarviefu.github.io/IIIF-Service-Workbench/architecture.html)：查看 Service Workbench 与 Annotation Parser 如何衔接，以及标注数据如何进入关系分析（可缩放、可点击）。
+
 ## 功能
 
 - **图像服务**：Image API 2.0 Level 2，支持任意区域、尺寸、90° 旋转、镜像、灰度/二值，支持 JPEG / PNG / WebP / TIFF
